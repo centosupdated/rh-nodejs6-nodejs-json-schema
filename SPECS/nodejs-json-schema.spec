@@ -7,7 +7,7 @@
 
 Name:       %{?scl_prefix}nodejs-%{npm_name}
 Version:    0.2.2
-Release:    2%{?dist}
+Release:    3%{?dist}
 Summary:    JSON Schema validation and specifications
 License:    BSD and AFL
 URL:        http://github.com/kriszyp/json-schema
@@ -48,6 +48,9 @@ cp -pfr draft-00 draft-01 draft-02 draft-03 draft-04 lib package.json %{buildroo
 %doc README.md
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.2.2-3
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Tue Sep 20 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.2.2-2
 - Initial build
 
